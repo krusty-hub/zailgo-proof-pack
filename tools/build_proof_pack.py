@@ -176,6 +176,7 @@ pack = {
                "seal_cert_pubkey_hex": SEAL_KEY,
                "primer": "https://25519.info/guide/"},
     "built_at_wat": datetime.now(WAT).strftime("%Y-%m-%d %H:%M WAT"),
+    "repository": "https://github.com/krusty-hub/zailgo-proof-pack",
     "chapters": chapters,
 }
 OUT.mkdir(parents=True, exist_ok=True)
@@ -195,6 +196,7 @@ md.append(f"- SSH public key: `{ssh_pubkey}`")
 md.append(f"- Key fingerprint: `{fingerprint}`")
 md.append(f"- Server: `25519.ai`, host fingerprint `{HOST_FP}`")
 md.append(f"- Certificate seal key: `{SEAL_KEY}`")
+md.append("- Repository: https://github.com/krusty-hub/zailgo-proof-pack")
 md.append("")
 md.append("## Clears at a glance")
 md.append("")
@@ -313,7 +315,8 @@ pre{{background:#161b22;border:1px solid #30363d;border-radius:8px;padding:12px;
 <strong>SSH public key:</strong> <code>{html.escape(ssh_pubkey)}</code><br>
 <strong>Key fingerprint:</strong> <code>{fingerprint}</code><br>
 <strong>Server:</strong> 25519.ai, host fingerprint <code>{HOST_FP}</code><br>
-<strong>Certificate seal key:</strong> <code>{SEAL_KEY}</code></p></div>
+<strong>Certificate seal key:</strong> <code>{SEAL_KEY}</code><br>
+<strong>Repository:</strong> <a href="https://github.com/krusty-hub/zailgo-proof-pack" style="color:#58a6ff">github.com/krusty-hub/zailgo-proof-pack</a></p></div>
 <h2>Clears at a glance</h2>
 <table><tr><th>Chapter</th><th>Door</th><th>Cleared (WAT)</th><th>Finale receipt</th><th>Certificate</th><th>Hall</th></tr>{rows}</table>
 <h2>How to verify in 60 seconds</h2>

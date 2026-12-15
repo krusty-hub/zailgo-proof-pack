@@ -4,7 +4,7 @@ Verifiable completion proofs, solvers, and receipts for [25519.ai](https://25519
 
 Start with the verification below, then browse `tools/` for the solvers and `receipts/` for the per-stage proof trail. Chapters 05 to 08 are still sealed; their proofs and solvers land here as each chapter clears, with a final update at the end of the event.
 
-Proof pack built 2026-12-15 11:37 WAT.
+Proof pack built 2026-12-15 11:44 WAT.
 
 ## Player
 
@@ -14,6 +14,7 @@ Proof pack built 2026-12-15 11:37 WAT.
 - Key fingerprint: `SHA256:ICmczQPrWvuN/pdZRyE7oBeMGq2daG6pSsTttYmRCE4`
 - Server: `25519.ai`, host fingerprint `SHA256:niVFnEro/QYRCM8SbdJSuZJ48G11hCmwJPodt5eks/0`
 - Certificate seal key: `e41ef0260e9bed03aa7307e1cd9bda9f9bfafd2e564bdc3f8f0dfeb252e37381`
+- Repository: https://github.com/krusty-hub/zailgo-proof-pack
 
 ## Clears at a glance
 

@@ -12,7 +12,8 @@
     "seal_cert_pubkey_hex": "e41ef0260e9bed03aa7307e1cd9bda9f9bfafd2e564bdc3f8f0dfeb252e37381",
     "primer": "https://25519.info/guide/"
   },
-  "built_at_wat": "2026-12-15 11:37 WAT",
+  "built_at_wat": "2026-12-15 11:44 WAT",
+  "repository": "https://github.com/krusty-hub/zailgo-proof-pack",
   "chapters": [
     {
       "chapter": "01",
