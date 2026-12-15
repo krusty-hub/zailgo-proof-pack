@@ -33,6 +33,7 @@ No server contact, no attempts burned, no submissions made yet.
 3. Hex vs raw bytes is bug #1. bytes(key)/raw32 = bytes.fromhex. hex/ascii = .encode().
 4. Verify 100% offline before any SUBMIT/COMMIT/SEAL/SETTLE. Bad MAC = free. Valid MAC + wrong final = hard-lock or 5-min cooldown.
 5. Save every receipt in receipts/. After OK completion, fresh session, HALL OPT-IN.
+6. After each chapter clear, update the public proof repo https://github.com/krusty-hub/zailgo-proof-pack: extend tools/build_proof_pack.py to the new chapter, rebuild the pack, rerun tools/stage_github_repo.py (secret scan must pass), commit, and push. At the end of the event (8 of 8), publish the final pack update and close the roadmap. Private keys, state.json files, server binaries, prepared-answer files, and uncleared-chapter kits never enter the repo.
 
 ## Ch01 order of operations (all offline-verified before sending)
 1. STATUS intake.sock, pull archive.pub + dispatch.log, verify 10 rows offline, 1 valid. Seal = HMAC(intake_nonce, SHA256(frame)). Never submit .quarantine/intake.seal. Do not burn 8 verify oracle calls.
