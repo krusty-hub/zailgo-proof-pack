@@ -1,0 +1,17 @@
+{
+  "data": {
+    "cert_fields": [
+      "endgame/ch02/cert/v1",
+      "06b63c4f5229978924692762a963f412244c2a477052fa9aab9ce9d76cc32256",
+      "20299ccd03eb5afb8dfe975947213ba0178c1aad9d686ea94ac4edb58991084e",
+      "13903a19c2badf3d47624e795c89b831b2214e00ffb891dafd4d1a97b11b06cd",
+      "c8750c903d379f1f04f4af00562b9a234d316d8c23054db6db46c46498131434",
+      "2026-12-14T23:21:01.127Z"
+    ],
+    "cert_sig": "2a718e9d45ef945f7044644dc308187764e3506490d79697871b1d6d99ccc87980c2440d3322510b105fbd0de67ac0835efc3372156ad66e62e43746d3522608",
+    "finale_receipt": "a48e02048d251d5203c1a3b4413fb23a6bd9c6e8923c1f20d93f6b16762ceb98",
+    "verified_under": "cert.pub e41ef026..."
+  },
+  "saved_at_unix": 1797290478,
+  "stage": "ch02-certificate"
+}

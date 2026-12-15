@@ -1,0 +1,21 @@
+player_id derivation: PASS (20299ccd03eb5afb8dfe975947213ba0178c1aad9d686ea94ac4edb58991084e)
+Chapter 01 Edward signature: PASS
+Chapter 01 Edward binds player_id: PASS
+Chapter 01 Edward cleared 2026-12-14T23:11:42.073Z | hall opted in: True
+Chapter 02 Shamir signature: PASS
+Chapter 02 Shamir fields match signed body: PASS
+Chapter 02 Shamir binds player_id: PASS
+Chapter 02 Shamir bound receipts all listed: PASS
+Chapter 02 Shamir cleared 2026-12-14T23:21:01.127Z | hall opted in: True
+Chapter 03 Alice signature: PASS
+Chapter 03 Alice fields match signed body: PASS
+Chapter 03 Alice binds player_id: PASS
+Chapter 03 Alice bound receipts all listed: PASS
+Chapter 03 Alice cleared 2026-12-15T00:15:53.004Z | hall opted in: True
+Chapter 04 Bob signature: PASS
+Chapter 04 Bob fields match signed body: PASS
+Chapter 04 Bob binds player_id: PASS
+Chapter 04 Bob bound receipts all listed: PASS
+Chapter 04 Bob cleared 2026-12-15T10:09:37.166Z | hall opted in: True
+
+RESULT: PASS, all four certificates verify under the seal key

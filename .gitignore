@@ -1,0 +1,11 @@
+*.key
+*.bak
+id_ed25519*
+state.json
+*-prepared-*.json
+.venv/
+__pycache__/
+bin/
+sysroot/
+ch05_recon.py
+test_ch05_readiness.py

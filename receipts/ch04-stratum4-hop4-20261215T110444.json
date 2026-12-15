@@ -1,0 +1,13 @@
+{
+  "data": {
+    "checks": {
+      "ambient-within-r-outer": true,
+      "phason-cumulative-within": true,
+      "phason-single-within": true,
+      "syndrome-matches": true
+    },
+    "reply": "STEP HOP 4 7wYAAEsIAABD/P//m/f//+YHAAAoBgAAWf///ywDAACj8///W/z//5sBAAC+/P//YgcAANQAAADaFAAAgPv//73///8wAgAAxfn//48BAAA9BQAAEPz//zH8//+d/P//4fn//zH4//8U/P//5P7//wz1//8EBQAAiwYAAJ0PAAD+AAAARPL//5r9//+//v//EPz//6cCAAC0/P//t/b//zkGAAB39///kf3//8n2///AAwAA3QIAAEX2//8tAwAAl////ycAAADp+P//HQoAAKQHAADjAgAA2QgAAKz4///3/f//h/r//x3///9hAAAAIPL//wn7//+s/P//Yv3//1oDAABbDQAATQQAABMDAACe+///OP7//zgCAAAg/P//if3//6P+//9v+v//qP///wH////K+P//Tvn///r7//89AgAAH/H//3X4//+LAgAATREAAKj5//9P+f//rQgAAEcHAADgAAAAsvv//3Tz//8B/P//kA0AAAj1//90AgAA eca7f2dbd13c07dcf54982e5c00a75c6a3664e0cfa70b25311064e8e4abd2822\nROUND=5 DIGEST=7e95136bc8550ce506a65800d395d209ce162550c957d19960cfe4c393b421e6 BUDGET=4/8 COST=1 NEXT_COST=1\nOK HOP=4 drift_scaled=5000448 vdf_g=28af4fbdc1004404bc4484e96652837c3c34b10337f11e1889d847f45d49b0851816f1ba67acba0ae56d98b80c27f479270b26705ad913e31946dc9d90db3c1c3ee54da17dabee894b5e0e4105061eb36e65b46316e72c00e9c89537f051288868aaf0e22b1dbfc37f220be12517225ba3f46d282966199d2c4ba4b6de9b1b905e86fd46ff2ee2c2480acbfd68cbccce0af7d7ddf0e7792d9d1c9daaf7c6d4eaa1ec7cdeadb9adf7e6581dcda8de00390147f2c64bf794a0063d7c147b64f249f4a319fe0a144da68a24faaf4774c2d30751f00a6adbf22b6d89b9a2432e17ac8e1cfdfd613e5bcb19e7e0a361c1f65fd1af9652c127cc7dd80ef77f2a272fae vdf_T=45000000"
+  },
+  "saved_at_unix": 1797329084,
+  "stage": "ch04-stratum4-hop4"
+}

@@ -1,0 +1,11 @@
+{
+  "data": {
+    "cand": "cand-1",
+    "cert_fields": null,
+    "epoch_salt": "85aab0148740d843d8a051c1841c97a7",
+    "hall": "STEP HALL OPT-IN efc55f2157469cd3e347e7f09eb867a151453914afa2afdc7195e3a976109800\nROUND=1 DIGEST=9999f079166a6c271243cdc740e66988c7a25d9bbfb7064285649f4d959964ab BUDGET=5/6 COST=0 NEXT_COST=1\nOK opted_in=1",
+    "proof": "10658722e37b77c10a463e41407590a61038dd24c12f416a45d804843bf041db"
+  },
+  "saved_at_unix": 1797290469,
+  "stage": "ch02-completion"
+}

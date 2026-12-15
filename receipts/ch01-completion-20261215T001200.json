@@ -1,0 +1,24 @@
+{
+  "data": {
+    "answers": {
+      "x1_vault_receipt": "19e3cb15228dee014505a0eef3121b7e65f6daf9bda12e8128878d51aecced7e",
+      "x2_optical_seal": "c9ece85086047139a25b196f3250cea3189ff3b4a1dc88f9a0563b67da54cabc",
+      "x3_witness_seal": "d3e19f0022f4a844b9391c970ad4767e5b3bd49dc48c7d5b7490982b65a938b2",
+      "x4_attest_token": "stored in ch01/gates_token.txt"
+    },
+    "cert_key": "e41ef0260e9bed03aa7307e1cd9bda9f9bfafd2e564bdc3f8f0dfeb252e37381",
+    "cert_msg": "endgame/v2/cert/20299ccd03eb5afb8dfe975947213ba0178c1aad9d686ea94ac4edb58991084e/1797289902073",
+    "cert_sig": "33c160f4174affc62c63bb61de0bc89d3f635e443c5e680828dce71d696bb1487f28676a33ac7d25db5fbede50c12a76d93c96c2f12c131807b9d582c7646101",
+    "cert_verified_against_published_seal_key": true,
+    "finale_seal": "937436ed96f4f9c7d6b6181f48380c957b37461c9b4e8b2c6dde764ba84e089a",
+    "hall_opt_in": "OK hall opt-in recorded",
+    "notes": [
+      "Witness liar on live server was witness-beta (leaf 35); its leaf decompressed as valid point while honest alpha leaf did not, opposite of primer heuristic. Inclusion proofs verified for both trees (node=SHA256(0x01||L||R)). ERR seal was free; inverted-orientation seal accepted.",
+      "Journal bodies need final LF restored before verify.",
+      "Server kex is mlkem768x25519-sha256 only; asyncssh client required, OpenSSH 9.6 cannot negotiate."
+    ],
+    "result": "OK completion"
+  },
+  "saved_at_unix": 1797289920,
+  "stage": "ch01-completion"
+}

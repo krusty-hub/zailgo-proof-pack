@@ -1,0 +1,27 @@
+{
+  "data": {
+    "e": [
+      6,
+      7,
+      -9,
+      -3,
+      -1,
+      5,
+      4,
+      6,
+      -1,
+      -4,
+      0,
+      1,
+      6,
+      -8,
+      1,
+      3
+    ],
+    "norm1": 65,
+    "norm2": 381,
+    "reply": "STEP JUMP 6,7,-9,-3,-1,5,4,6,-1,-4,0,1,6,-8,1,3 95aa969d2082a37f9b46de79d4dff2b8c17246f86e3f8681ea52f59bab776811\nROUND=1 DIGEST=d76bd3d6f3630e45cb4908f82b0aea79ae6b267248787ec72312b77eed8840a9 BUDGET=5/6 COST=1 NEXT_COST=1\nOK JUMP-ACCEPTED vdf_g=b5a9f9ad9c97ef36d169e2baf7facd8c42670f43076f59905b1b6019907d7d813f2a2cbe5c9c8e2ae4dc18e2b1e403638e8a14dbce8d6be9dc0dc3e25b72a597a52fef2020fc863a5dd0d19c08a52f1a8b9cfcdcacdcbe9803c7804c272414a88fe79525b07853ad2996f53b0dbf85022795ea43faaafa0f113993ba8c9cc4f946be3a261e0ea59d2a9092372828adee6e7d8ecb5598cb8ffd95e245c9cc9141fe9a69b0abc2385c085dd6749f81243e2317e584481fde39f77ffc320f3e13d5924dc7840b279491ba71eb533d28799be15fdeef6c7b949128ce3d0221d5097783b9fa68d3c03b7cc71202466e195a1fae2716143a08c8c39c8fefc9be8f5766 vdf_T=45000000"
+  },
+  "saved_at_unix": 1797319329,
+  "stage": "ch04-stratum2-jump"
+}

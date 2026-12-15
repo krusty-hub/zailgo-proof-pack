@@ -1,0 +1,27 @@
+{
+  "data": {
+    "f": [
+      -784,
+      234,
+      -182,
+      478,
+      458,
+      3,
+      -348,
+      -637,
+      -299,
+      -904,
+      455,
+      763,
+      -333,
+      -87,
+      -522,
+      61
+    ],
+    "norm_sq": 3758140,
+    "reply": "STEP FOLD 0058a01b1f9988aa80747a59b962c8c16ca0262aba -784,234,-182,478,458,3,-348,-637,-299,-904,455,763,-333,-87,-522,61 3758140 9561c7fcfed0f5e80c907c701945d58bcdb59f72efa1963adfe0c6cf72466363\nROUND=2 DIGEST=a98e68e82d37f980fce732f68fbc763846ecac7a9758465fa49518108e1339ed BUDGET=7/8 COST=0 NEXT_COST=1\nOK cleared\nnorm_sq=3758140\ntrapdoor_block=4\ntrapdoor_sha256=a87182d0c06417d5b5b179e801971ec538f9d789ddbe654720d1e8a3a85d4449\nreceipt=ee762f4a4944fc56a4412f9d66fd31b425aad31e72fdf7822781a5e2cb98179b",
+    "tower_eval": "0058a01b1f9988aa80747a59b962c8c16ca0262aba"
+  },
+  "saved_at_unix": 1797293480,
+  "stage": "ch03-act4"
+}

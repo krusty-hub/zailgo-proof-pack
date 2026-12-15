@@ -1,0 +1,195 @@
+{
+  "title": "ZAILGO (edward-04) completion proof pack",
+  "player": {
+    "name": "Plutonium",
+    "player_id": "20299ccd03eb5afb8dfe975947213ba0178c1aad9d686ea94ac4edb58991084e",
+    "ssh_pubkey": "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOggggyg4+X6nDJXLESsyKuq+mq43+bXwdEi/PDquiId",
+    "key_fingerprint": "SHA256:ICmczQPrWvuN/pdZRyE7oBeMGq2daG6pSsTttYmRCE4"
+  },
+  "server": {
+    "host": "25519.ai",
+    "host_fingerprint": "SHA256:niVFnEro/QYRCM8SbdJSuZJ48G11hCmwJPodt5eks/0",
+    "seal_cert_pubkey_hex": "e41ef0260e9bed03aa7307e1cd9bda9f9bfafd2e564bdc3f8f0dfeb252e37381",
+    "primer": "https://25519.info/guide/"
+  },
+  "built_at_wat": "2026-12-15 11:37 WAT",
+  "chapters": [
+    {
+      "chapter": "01",
+      "name": "Edward",
+      "door": "ssh 25519.ai",
+      "stages": [
+        "Intake I-II",
+        "Vault",
+        "Optics",
+        "Witness",
+        "Gates",
+        "Finale"
+      ],
+      "techniques": [
+        "Ed25519 nonce-reuse key recovery from journal signature pairs",
+        "Winternitz one-time signature chain handling in the Vault cover search",
+        "Visual XOR stacking to recover the Optics payload",
+        "Merkle bisection with cryptographic liar detection (witness-beta at leaf 35)",
+        "Broken Schnorr gate forgery and a Shamir-shared finale seal"
+      ],
+      "cleared_at_utc": "2026-12-14T23:11:42.073Z",
+      "cleared_at_wat": "2026-12-15 00:11:42 WAT",
+      "finale_receipt": "937436ed96f4f9c7d6b6181f48380c957b37461c9b4e8b2c6dde764ba84e089a",
+      "finale_label": "Finale seal",
+      "act_receipts": {
+        "Vault receipt": "19e3cb15228dee014505a0eef3121b7e65f6daf9bda12e8128878d51aecced7e",
+        "Optics seal": "c9ece85086047139a25b196f3250cea3189ff3b4a1dc88f9a0563b67da54cabc",
+        "Witness seal": "d3e19f0022f4a844b9391c970ad4767e5b3bd49dc48c7d5b7490982b65a938b2"
+      },
+      "hall_opt_in": true,
+      "cert": {
+        "format": "signed message",
+        "cert_msg": "endgame/v2/cert/20299ccd03eb5afb8dfe975947213ba0178c1aad9d686ea94ac4edb58991084e/1797289902073",
+        "body_hex": "656e6467616d652f76322f636572742f323032393963636430336562356166623864666539373539343732313362613031373863316161643964363836656139346163346564623538393931303834652f31373937323839393032303733",
+        "sig_hex": "33c160f4174affc62c63bb61de0bc89d3f635e443c5e680828dce71d696bb1487f28676a33ac7d25db5fbede50c12a76d93c96c2f12c131807b9d582c7646101",
+        "verified": true
+      },
+      "notes": "Zero alarms, zero cooldowns, attempts untouched at 3/3."
+    },
+    {
+      "chapter": "02",
+      "name": "Shamir",
+      "door": "ssh -tt shamir@25519.ai",
+      "stages": [
+        "Ledger",
+        "Oracle",
+        "Custodians",
+        "Envelope",
+        "Finale"
+      ],
+      "techniques": [
+        "HMAC STEP ratchet sessions with per-turn digest chaining",
+        "Tampered ledger reconstruction anchored under root.pub (real signer decided by anchor, framing cutover and rotated segment recovery)",
+        "Hadamard oracle secret recovery from 8 calibrated queries",
+        "Custodian liar detection by pair cross-terms at both coordinates (honest pair B, L)",
+        "HKDF and AES-GCM envelope canonicalization across TLV, KV, and JSON engines, each validated against live SAMPLE output"
+      ],
+      "cleared_at_utc": "2026-12-14T23:21:01.127Z",
+      "cleared_at_wat": "2026-12-15 00:21:01 WAT",
+      "finale_receipt": "a48e02048d251d5203c1a3b4413fb23a6bd9c6e8923c1f20d93f6b16762ceb98",
+      "finale_label": "Finale receipt",
+      "act_receipts": {
+        "Act 1 receipt": "41c0f2c394f758abee9077f06e0c5286788393a0fdcbd69f9c26911367615a0f",
+        "Act 2 receipt": "e80dd9c9674cba208e7d6e4e062887157fc1222e1a6d1af37a6f24bd812b0602",
+        "Act 3 receipt": "13903a19c2badf3d47624e795c89b831b2214e00ffb891dafd4d1a97b11b06cd",
+        "Act 4 receipt": "c8750c903d379f1f04f4af00562b9a234d316d8c23054db6db46c46498131434"
+      },
+      "hall_opt_in": true,
+      "cert": {
+        "format": "NUL-joined fields",
+        "fields": [
+          "endgame/ch02/cert/v1",
+          "06b63c4f5229978924692762a963f412244c2a477052fa9aab9ce9d76cc32256",
+          "20299ccd03eb5afb8dfe975947213ba0178c1aad9d686ea94ac4edb58991084e",
+          "13903a19c2badf3d47624e795c89b831b2214e00ffb891dafd4d1a97b11b06cd",
+          "c8750c903d379f1f04f4af00562b9a234d316d8c23054db6db46c46498131434",
+          "2026-12-14T23:21:01.127Z"
+        ],
+        "body_hex": "656e6467616d652f636830322f636572742f7631003036623633633466353232393937383932343639323736326139363366343132323434633261343737303532666139616162396365396437366363333232353600323032393963636430336562356166623864666539373539343732313362613031373863316161643964363836656139346163346564623538393931303834650031333930336131396332626164663364343736323465373935633839623833316232323134653030666662383931646166643464316139376231316230366364006338373530633930336433373966316630346634616630303536326239613233346433313664386332333035346462366462343663343634393831333134333400323032362d31322d31345432333a32313a30312e3132375a",
+        "sig_hex": "2a718e9d45ef945f7044644dc308187764e3506490d79697871b1d6d99ccc87980c2440d3322510b105fbd0de67ac0835efc3372156ad66e62e43746d3522608",
+        "verified": true
+      },
+      "notes": "Clean run, no hard-locks and no bad submissions. Certificate binds the Act 3 and Act 4 receipts."
+    },
+    {
+      "chapter": "03",
+      "name": "Alice",
+      "door": "ssh -tt alice@25519.ai",
+      "stages": [
+        "Hash",
+        "Circuit",
+        "Beacon",
+        "Tower",
+        "Finale"
+      ],
+      "techniques": [
+        "Constructive steering collision for an 18-round SHA-256 variant (t=3, found at trial 7)",
+        "Reversible Toffoli circuit synthesis, exhaustively verified over all inputs (125 gates, volume 952)",
+        "Fermat factoring of a 512-bit beacon modulus and packed commitments, three consecutive round wins",
+        "Binary-field GHASH tower folding over 16 root-signed witness rows, decoy signers rejected",
+        "Wesolowski VDF at T=2,500,000 plus 40D lattice CVP (dist2 174,366 against a 259,281 bound)"
+      ],
+      "cleared_at_utc": "2026-12-15T00:15:53.004Z",
+      "cleared_at_wat": "2026-12-15 01:15:53 WAT",
+      "finale_receipt": null,
+      "finale_label": "Finale (SETTLE accepted, certificate issued)",
+      "act_receipts": {
+        "Act 1 receipt": "3f828ec26b6d289fd7217835857bf8c7063ccd3fbf6a89abe4ca5089b9beb504",
+        "Act 2 receipt": "a75e48d3666ce02e48016137afb1005730daa4896820d65281f079e0b13e4ab4",
+        "Act 3 receipt": "998707e6c988d7c7e282f716bde028a45d1c35609616d8fa02994b94bad9d641",
+        "Act 4 receipt": "ee762f4a4944fc56a4412f9d66fd31b425aad31e72fdf7822781a5e2cb98179b"
+      },
+      "hall_opt_in": true,
+      "cert": {
+        "format": "NUL-joined fields",
+        "fields": [
+          "endgame/ch03/cert/v1",
+          "06b63c4f5229978924692762a963f412244c2a477052fa9aab9ce9d76cc32256",
+          "20299ccd03eb5afb8dfe975947213ba0178c1aad9d686ea94ac4edb58991084e",
+          "998707e6c988d7c7e282f716bde028a45d1c35609616d8fa02994b94bad9d641",
+          "ee762f4a4944fc56a4412f9d66fd31b425aad31e72fdf7822781a5e2cb98179b",
+          "27dbb2f9568d4bb2c43af5d7bde63f0855b241d71ec4bd6aafc0bbb12835fd31b237ec089cd6039c35a0b5720acaa9ee1f0151d36690fc6b1b1a28a10e963a26199eeb95c8c03d88c931b5258722e2c1566f4d0d97a97dc5bc7f529e91584594735ef86ffd5370dc3a74aef88009a2691d4ed4a5e567d67c288e73dd0186f8aa8e851d832796b8d5679d8297955ff88f3ae3361533f4cee92ae53ffa3c2629a7dd71ac396955c7319bfb4d9764027e31227bb6dd5c4f32b852c4b0adfa6c47c431c51a05c2d52b57ea2d79d4a9c745798df848a17631374c0540091bf3e2799faa1db6937630504d52b332d659dba93169227d0c3762952051283149d5d37097",
+          "2026-12-15T00:15:53.004Z"
+        ],
+        "body_hex": "656e6467616d652f636830332f636572742f7631003036623633633466353232393937383932343639323736326139363366343132323434633261343737303532666139616162396365396437366363333232353600323032393963636430336562356166623864666539373539343732313362613031373863316161643964363836656139346163346564623538393931303834650039393837303765366339383864376337653238326637313662646530323861343564316333353630393631366438666130323939346239346261643964363431006565373632663461343934346663353661343431326639643636666433316234323561616433316537326664663738323237383161356532636239383137396200323764626232663935363864346262326334336166356437626465363366303835356232343164373165633462643661616663306262623132383335666433316232333765633038396364363033396333356130623537323061636161396565316630313531643336363930666336623162316132386131306539363361323631393965656239356338633033643838633933316235323538373232653263313536366634643064393761393764633562633766353239653931353834353934373335656638366666643533373064633361373461656638383030396132363931643465643461356535363764363763323838653733646430313836663861613865383531643833323739366238643536373964383239373935356666383866336165333336313533336634636565393261653533666661336332363239613764643731616333393639353563373331396266623464393736343032376533313232376262366464356334663332623835326334623061646661366334376334333163353161303563326435326235376561326437396434613963373435373938646638343861313736333133373463303534303039316266336532373939666161316462363933373633303530346435326233333264363539646261393331363932323764306333373632393532303531323833313439643564333730393700323032362d31322d31355430303a31353a35332e3030345a",
+        "sig_hex": "79ff64aaa30fcd8a2a2b2e57d7394ac03d55b30c429a4441021ca7be56a4e8c166f47f6a6e34886cffc607ba5548fa30821fcf83d9d3e53deb9ce6c46a560c06",
+        "verified": true
+      },
+      "notes": "Certificate binds the Act 3 and Act 4 receipts and the VDF output y. One VDF submission was rejected for a prime-derivation variant, corrected to counter iteration, then accepted. No act hard-locked."
+    },
+    {
+      "chapter": "04",
+      "name": "Bob",
+      "door": "ssh -tt bob@25519.ai",
+      "stages": [
+        "Layer-0",
+        "Penrose",
+        "Torus",
+        "Relay",
+        "Core",
+        "Topdoor"
+      ],
+      "techniques": [
+        "16-QAM audio knock decoding with parity-checked frames",
+        "RISC-V Keccak sponge VM reversing (mirror.rv64), circuit proven with a custom emulator before submission, accepted first try",
+        "Imaginary quadratic class-group index calculus: C relation sieve (1,105 verified relations), modular HNF, exact CVP with error norms 381 and 65",
+        "ML-KEM-768 decapsulation oracle secret recovery from 8 crafted probes, secret verified with max error 2",
+        "96D phason lattice traversal across 4 hops with BKZ reduction and drift-canceling targets",
+        "Four 45,000,000-step Wesolowski VDFs and a hybrid post-quantum age BIND and UNLOCK finale"
+      ],
+      "cleared_at_utc": "2026-12-15T10:09:37.166Z",
+      "cleared_at_wat": "2026-12-15 11:09:37 WAT",
+      "finale_receipt": "eab02a7d8fe55dbc8de552b3d3447f8f1ea8f6862d2ea1b423cfc2b090999dbb",
+      "finale_label": "Topdoor finale receipt",
+      "act_receipts": {
+        "Stratum 1 receipt": "58f1280d1b69b74540922a077375f1a6fb99bdb5e69538bff8c0ba732c2b0a12",
+        "Stratum 2 receipt": "3b022bc0a1aec236bf2a9e77a8db6c710af7bba5cee022b1f48f090804c9436c",
+        "Stratum 3 receipt": "a553322d672ed79659d6ac43bc2aa3152e5579231f301b4c8800556045633635",
+        "Stratum 4 receipt": "170d6cd86b51e21237fc6263e29498b523a25c09f2cf347f507c474577297115"
+      },
+      "hall_opt_in": true,
+      "cert": {
+        "format": "NUL-joined fields",
+        "fields": [
+          "endgame/ch04/cert/v1",
+          "06b63c4f5229978924692762a963f412244c2a477052fa9aab9ce9d76cc32256",
+          "20299ccd03eb5afb8dfe975947213ba0178c1aad9d686ea94ac4edb58991084e",
+          "a553322d672ed79659d6ac43bc2aa3152e5579231f301b4c8800556045633635",
+          "170d6cd86b51e21237fc6263e29498b523a25c09f2cf347f507c474577297115",
+          "73d43005ea6ffb967c3ecf355b411413db728ca51d1f3fd800c41f82803351a2",
+          "2026-12-15T10:09:37.166Z"
+        ],
+        "body_hex": "656e6467616d652f636830342f636572742f76310030366236336334663532323939373839323436393237363261393633663431323234346332613437373035326661396161623963653964373663633332323536003230323939636364303365623561666238646665393735393437323133626130313738633161616439643638366561393461633465646235383939313038346500613535333332326436373265643739363539643661633433626332616133313532653535373932333166333031623463383830303535363034353633333633350031373064366364383662353165323132333766633632363365323934393862353233613235633039663263663334376635303763343734353737323937313135003733643433303035656136666662393637633365636633353562343131343133646237323863613531643166336664383030633431663832383033333531613200323032362d31322d31355431303a30393a33372e3136365a",
+        "sig_hex": "e578ef8707e0dc149e772bf372098226bd592a620403227e3894fccfb94adb1b0b97725ce04a3287ca2a6136e4a641ac4925141af0c4a7de185c9f1a030a370c",
+        "verified": true
+      },
+      "notes": "Certificate binds the Stratum III and IV receipts and the post-quantum recipient hash. No act hard-locked and no paid reset was used in any chapter."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "data": {
+    "fields": [
+      "endgame/ch04/cert/v1",
+      "06b63c4f5229978924692762a963f412244c2a477052fa9aab9ce9d76cc32256",
+      "20299ccd03eb5afb8dfe975947213ba0178c1aad9d686ea94ac4edb58991084e",
+      "a553322d672ed79659d6ac43bc2aa3152e5579231f301b4c8800556045633635",
+      "170d6cd86b51e21237fc6263e29498b523a25c09f2cf347f507c474577297115",
+      "73d43005ea6ffb967c3ecf355b411413db728ca51d1f3fd800c41f82803351a2",
+      "2026-12-15T10:09:37.166Z"
+    ],
+    "verified": true
+  },
+  "saved_at_unix": 1797329381,
+  "stage": "ch04-certificate"
+}

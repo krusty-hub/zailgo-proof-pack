@@ -1,0 +1,9 @@
+{
+  "data": {
+    "act1_tip": "4eb7d41186cab7e18ea02df42e8d080b89e7aae0a454bef5add1b6f685ba65cb",
+    "receipt_1": "41c0f2c394f758abee9077f06e0c5286788393a0fdcbd69f9c26911367615a0f",
+    "reply": "STEP SUBMIT 4eb7d41186cab7e18ea02df42e8d080b89e7aae0a454bef5add1b6f685ba65cb f807b69c33bf89e8449e4dcf95a1dbf557fd12b7c1f6d9eac49d3902fd9c94d6\nROUND=1 DIGEST=1f4fc43194a4f88f7b718b3d7f0603275e8239e036a19d35513af6773c75ff05 BUDGET=6/6 COST=0 NEXT_COST=1\nOK cleared\nact1_tip=4eb7d41186cab7e18ea02df42e8d080b89e7aae0a454bef5add1b6f685ba65cb\nreceipt=41c0f2c394f758abee9077f06e0c5286788393a0fdcbd69f9c26911367615a0f"
+  },
+  "saved_at_unix": 1797290203,
+  "stage": "ch02-act1"
+}
