@@ -35,6 +35,12 @@ FINAL_VERBS = (
     "CIRCUIT", "JUMP", "HOP", "UNLOCK", "VDF",
 )
 
+# Chapter 05 (modem.1, 2026-12-16): the SB-12 line card spends credits
+# on OPEN (wrong knock/word) and STEP (wrong signal); CLEAR finalizes
+# the run and HALL records the mark. Gated for ch05 only: OPEN is a
+# free verb in Ch04 and must stay ungated there.
+FINAL_VERBS_CH05 = ("OPEN", "STEP", "CLEAR", "HALL")
+
 STEP_CHAPTERS = ("ch02", "ch03", "ch04", "ch05", "ch06", "ch07", "ch08")
 
 
@@ -54,7 +60,8 @@ class StepState:
     def sign(self, payload, offline_checks=None):
         """Return the STEP line for payload. Final verbs require checks."""
         verb = payload.strip().split()[0].upper() if payload.strip() else ""
-        if verb in FINAL_VERBS:
+        gated = FINAL_VERBS + (FINAL_VERBS_CH05 if self.chapter == "ch05" else ())
+        if verb in gated:
             require_offline_verified(
                 f"{self.chapter} {verb}", offline_checks or {}
             )

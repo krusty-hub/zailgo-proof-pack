@@ -16,7 +16,7 @@ PACK = Path.home() / "workspace/goals/25519-ai-zailgo-challenge/files/zailgo-pro
 STAGE = ROOT / "repo-export/zailgo-proof-pack"
 REPO_URL = "https://github.com/krusty-hub/zailgo-proof-pack"
 
-HOLD_TOOLS = {"ch05_recon.py", "test_ch05_readiness.py"}
+HOLD_TOOLS = set()  # Chapter 05 cleared 2026-12-16; its kit is publishable now
 
 if STAGE.exists():
     for child in STAGE.iterdir():
@@ -33,26 +33,26 @@ for name in ["certs.json", "verify_proof_pack.py", "VERIFICATION_LOG.txt", "PROO
 pack_md = (PACK / "PROOF_PACK.md").read_text()
 intro = f"""# ZAILGO (edward-04) completion proof pack | Plutonium
 
-Verifiable completion proofs, solvers, and receipts for [25519.ai](https://25519.info/guide/) ZAILGO, the eight-chapter applied cryptography challenge played over SSH. Chapters 01 to 04 are cleared on one key, each with a server-signed certificate that verifies offline. Repository: {REPO_URL}
+Verifiable completion proofs, solvers, and receipts for [25519.ai](https://25519.info/guide/) ZAILGO, the eight-chapter applied cryptography challenge played over SSH. Chapters 01 to 05 are cleared on one key: Chapters 01 to 04 with server-signed certificates, Chapter 05 with a fully recomputable receipt chain. Repository: {REPO_URL}
 
-Start with the verification below, then browse `tools/` for the solvers and `receipts/` for the per-stage proof trail. Chapters 05 to 08 are still sealed; their proofs and solvers land here as each chapter clears, with a final update at the end of the event.
+Start with the verification below, then browse `tools/` for the solvers and `receipts/` for the per-stage proof trail. Chapters 06 to 08 are still sealed; their proofs and solvers land here as each chapter clears, with a final update at the end of the event.
 
 """
 body = pack_md.split("\n", 1)[1].lstrip("\n")
-body = body.replace("Four chapters cleared on one key, each with a server-signed completion certificate that verifies offline. Built ",
+body = body.replace("Five chapters cleared on one key. Chapters 01 to 04 carry server-signed completion certificates; Chapter 05 issues no certificate, so its proof is a fully recomputable FRAME and STEP receipt chain. Built ",
                     "Proof pack built ")
 tail = """
 ## Repository contents
 
 - `certs.json` and `verify_proof_pack.py`: machine-readable certificates and the offline checker
 - `PROOF_PACK.html`: the same proof pack as a standalone page
-- `tools/`: authored solvers, drivers, and helpers for Chapters 01 to 04 (Python and C)
-- `receipts/`: per-stage receipts and completion records for Chapters 01 to 04
+- `tools/`: authored solvers, drivers, and helpers for Chapters 01 to 05 (Python and C)
+- `receipts/`: per-stage receipts and completion records for Chapters 01 to 05
 - `docs/STATE.md`: chapter scoreboard, completion records, and live lessons
 - `docs/RUNBOOK.md`: operating rules for chapter runs
 - `ROADMAP.md`: what lands here as Chapters 05 to 08 clear
 
-Private keys, per-player state files, server binaries, and the Chapter 05 launch kit are intentionally not published. Puzzle parameters bind to the player key, so published receipts and solvers cannot be replayed as answers on another key.
+Private keys, per-player state files, and server binaries are intentionally not published. Puzzle parameters bind to the player key, so published receipts and solvers cannot be replayed as answers on another key.
 
 ## Reproducing the tooling
 
@@ -83,16 +83,16 @@ for p in sorted((ROOT / "receipts").glob("*.json")):
 
 (STAGE / "ROADMAP.md").write_text("""# Roadmap
 
-Chapters 01 to 04 are cleared and published here with certificates, receipts, and solvers.
+Chapters 01 to 05 are cleared and published here with certificates or receipt chains, receipts, and solvers.
 
-Chapters 05 to 08 are sealed as of 2026-12-15. As each chapter clears, this repository gains:
+Chapters 06 to 08 are sealed as of 2026-12-16. As each chapter clears, this repository gains:
 
 - The chapter completion certificate in `certs.json`, with the verifier extended to cover it
 - Per-stage receipts under `receipts/`
 - The chapter solvers and drivers under `tools/`
 - Updated scoreboard and lessons in `docs/STATE.md`
 
-A final update at the end of the event closes the pack at 8 of 8. The Chapter 05 launch kit (read-only recon skeleton and readiness tests) joins the repository with the Chapter 05 clear.
+A final update at the end of the event closes the pack at 8 of 8. Each future chapter's recon kit joins the repository with its clear.
 """)
 
 (STAGE / ".gitignore").write_text("""*.key
@@ -104,8 +104,6 @@ state.json
 __pycache__/
 bin/
 sysroot/
-ch05_recon.py
-test_ch05_readiness.py
 """)
 
 # Safety scan: fail loudly on anything private

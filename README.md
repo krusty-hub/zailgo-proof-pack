@@ -1,10 +1,10 @@
 # ZAILGO (edward-04) completion proof pack | Plutonium
 
-Verifiable completion proofs, solvers, and receipts for [25519.ai](https://25519.info/guide/) ZAILGO, the eight-chapter applied cryptography challenge played over SSH. Chapters 01 to 04 are cleared on one key, each with a server-signed certificate that verifies offline. Repository: https://github.com/krusty-hub/zailgo-proof-pack
+Verifiable completion proofs, solvers, and receipts for [25519.ai](https://25519.info/guide/) ZAILGO, the eight-chapter applied cryptography challenge played over SSH. Chapters 01 to 05 are cleared on one key: Chapters 01 to 04 with server-signed certificates, Chapter 05 with a fully recomputable receipt chain. Repository: https://github.com/krusty-hub/zailgo-proof-pack
 
-Start with the verification below, then browse `tools/` for the solvers and `receipts/` for the per-stage proof trail. Chapters 05 to 08 are still sealed; their proofs and solvers land here as each chapter clears, with a final update at the end of the event.
+Start with the verification below, then browse `tools/` for the solvers and `receipts/` for the per-stage proof trail. Chapters 06 to 08 are still sealed; their proofs and solvers land here as each chapter clears, with a final update at the end of the event.
 
-Proof pack built 2026-12-15 11:44 WAT.
+Proof pack built 2026-12-16 09:57 WAT.
 
 ## Player
 
@@ -24,17 +24,18 @@ Proof pack built 2026-12-15 11:44 WAT.
 | 02 Shamir | `ssh -tt shamir@25519.ai` | 2026-12-15 00:21:01 WAT | `a48e02048d251d52...` | verified | opted in |
 | 03 Alice | `ssh -tt alice@25519.ai` | 2026-12-15 01:15:53 WAT | `certificate issued` | verified | opted in |
 | 04 Bob | `ssh -tt bob@25519.ai` | 2026-12-15 11:09:37 WAT | `eab02a7d8fe55dbc...` | verified | opted in |
+| 05 Rivest | `ssh -tt rivest@25519.ai` | 2026-12-16 09:53:03 WAT | `4d59493ed5492163...` | receipt chain | opted in |
 
 ## How to verify in 60 seconds
 
-Run the checker in this folder. It recomputes the player ID from the public key, verifies every certificate signature under the seal key above, and confirms each certificate binds this player ID and the act receipts listed below.
+Run the checker in this folder. It recomputes the player ID from the public key, verifies every Chapter 01 to 04 certificate signature under the seal key above, confirms each certificate binds this player ID and the act receipts listed below, and for Chapter 05 recomputes every STEP from its FRAME and re-verifies the signature triage verdicts.
 
 ```
 pip install cryptography
 python3 verify_proof_pack.py
 ```
 
-Expected result: PASS on all four chapters. Full fields, bodies, and signatures sit in `certs.json`. Chapter 01 uses a signed message format; Chapters 02 to 04 sign NUL-joined certificate fields. The checker handles both.
+Expected result: PASS on all five chapters. Full fields, bodies, and signatures sit in `certs.json`. Chapter 01 uses a signed message format; Chapters 02 to 04 sign NUL-joined certificate fields; Chapter 05 recomputes from embedded FRAME data. The checker handles all three.
 
 ## Chapter 01 Edward
 
@@ -175,17 +176,53 @@ Certificate signature: `e578ef8707e0dc149e772bf372098226bd592a620403227e3894fccf
 
 Certificate binds the Stratum III and IV receipts and the post-quantum recipient hash. No act hard-locked and no paid reset was used in any chapter.
 
+## Chapter 05 Rivest
+
+- Door: `ssh -tt rivest@25519.ai`
+- Stages: Teaser QAM, Signed Board 00, VT520 Scope, Stereo Tape, SB-12 WPM
+- Cleared: 2026-12-16T08:53:03Z (2026-12-16 09:53:03 WAT)
+- CLEAR receipt: `4d59493ed5492163b8e76117a2fd8e546f805687b51bc2410274a3b0d2b686f7`
+- Hall: opted in
+
+Techniques used:
+
+- 4x16-QAM broadcast demodulation by two independent methods (768 of 768 data nibbles agree, parity 192 of 192)
+- Ed25519 signature triage under root.pub: anchor, Board 00, and calibration trace verify; the http-418 trace is a forged decoy
+- Kinetic snow scope decoding by inter-frame drift correlation, exposing the tape path
+- Stereo L-R phase cancellation to recover the line-card number and desk word beneath the intercept decoy
+- RV64IM QMF reversing: filter taps extracted from binary memory, receiver proven against a custom emulator on every round
+- Depth-6 wavelet packet pruning and synthesis: 32 wholly clear tiles per round, TX energy 1, jammed energy near zero
+
+Receipts:
+
+- Round 1 OK receipt: `9aee5abe653df72897b36b6d9bdbe30a674bc7eca16e3d2d218a544cd21fd678`
+- Round 2 OK receipt: `c0170df22b4400a4ac1bc407f097c50ad98fc61f8c4b69f1ecff984cc322be71`
+- Round 3 OK receipt: `4d59493ed5492163b8e76117a2fd8e546f805687b51bc2410274a3b0d2b686f7`
+
+Server-issued receipt chain (no certificate is issued for this chapter; every STEP below recomputes exactly from its FRAME):
+
+- Round 1: token `6cc7e160575cf19011fbfa7b788be2d84f3615c0bb427d2cfe04aae39efed9c7`, slots `1320`, nonce `398c7438776ecddddfe6687ff6d78726`, mask `000034048071879f`, OK receipt `9aee5abe653df72897b36b6d9bdbe30a674bc7eca16e3d2d218a544cd21fd678`
+- Round 2: token `cb7bc5fb73cfc3074ed307ff7ef1d1ca3e2039528aea55f2b5641d2a6ff2c919`, slots `3201`, nonce `62403cd38526b3d48bebe541e3333444`, mask `08000001e086e9ef`, OK receipt `c0170df22b4400a4ac1bc407f097c50ad98fc61f8c4b69f1ecff984cc322be71`
+- Round 3: token `0c2674f37d3f891d53380d1f37e275fc452c5c7857a1a39d04addc82f0b175d9`, slots `2013`, nonce `dc89a1053025cbc6bf7c668fb0c19e70`, mask `000054010070869f`, OK receipt `4d59493ed5492163b8e76117a2fd8e546f805687b51bc2410274a3b0d2b686f7`
+- CLEAR receipt: `4d59493ed5492163b8e76117a2fd8e546f805687b51bc2410274a3b0d2b686f7`
+- Replay: Fresh session re-OPEN 2026-12-16 replayed CLEAR 4d59493ed5492163b8e76117a2fd8e546f805687b51bc2410274a3b0d2b686f7 and OK HALL ON (ch05/cert_hunt_transcript.log).
+
+Signature triage under root.pub `9f792edc0b3a206f187ad888f8bb13ee4b4e55b055f7b406508c4db9e908ee77`: anchor, Board 00, and calibration trace verify; http-418 trace fails (forged decoy). The checker re-verifies all four verdicts from data embedded in certs.json.
+
+Cleared on the first attempt with zero of 6 credits spent: one OPEN and three STEPs, each verified offline and cross-checked against the RV64 emulator before sending. The server issues no certificate for this chapter, so the proof is the receipt chain above: every STEP recomputes exactly from its FRAME, and a fresh re-OPEN replayed the same CLEAR receipt. No Chapter 05 arena was announced.
+
 ## Run integrity
 
 - Every final answer was verified offline before submission, so no act hard-locked in any chapter and no paid reset was used.
+- Chapter 05 spent zero of its 6 credits: one OPEN and three STEPs, each verified offline and cross-checked against the RV64 emulator before sending.
 - Decoy files signed by rogue keys were rejected by verifying material under each chapter root.pub before trusting it.
 - Progress is key-bound by design: parameters, receipts, and secrets derive from the player key, so these clears cannot be copied from another player's answers.
 
 ## Context, stated plainly
 
-- Chapters 01 to 04 had public guides and prior community clears before these runs. The proof here is independent completion on this key, not first-clear credit.
+- Chapters 01 to 05 had public guides and prior community clears before these runs. The proof here is independent completion on this key, not first-clear credit.
 - The 140D Arena (2026-12-07T23:11Z to 2026-12-09T23:11Z, 11 participants) and the 160D Arena (2026-12-12T00:02:57Z to 2026-12-14T00:02:57Z, 10 participants) both closed before these clears, so no arena entries are claimed.
-- Chapters 05 to 08 were still sealed at the last check on 2026-12-15 11:24 WAT (4 of 8 seals broken). This key sits at the frontier for the next break.
+- Chapter 05 broke overnight on 2026-12-16 and was cleared the same morning at the frontier; no Chapter 05 arena was announced. Chapters 06 to 08 remain sealed (5 of 8 seals broken).
 
 ## What this demonstrates
 
@@ -194,19 +231,20 @@ Certificate binds the Stratum III and IV receipts and the post-quantum recipient
 - Lattice work: BKZ reduction, HNF, exact and embedded CVP in up to 96 dimensions
 - Hash and VDF engineering: steering collisions, Wesolowski proofs up to 45,000,000 steps
 - Binary reversing: stripped RISC-V VMs, custom emulation, proof before submission
+- Signal processing: 4x16-QAM demodulation, kinetic-drift scope decoding, stereo phase cancellation, wavelet packet synthesis under a jammer grid
 - Post-quantum practice: ML-KEM-768, hybrid age key exchange, post-quantum SSH key exchange
 
 ## Repository contents
 
 - `certs.json` and `verify_proof_pack.py`: machine-readable certificates and the offline checker
 - `PROOF_PACK.html`: the same proof pack as a standalone page
-- `tools/`: authored solvers, drivers, and helpers for Chapters 01 to 04 (Python and C)
-- `receipts/`: per-stage receipts and completion records for Chapters 01 to 04
+- `tools/`: authored solvers, drivers, and helpers for Chapters 01 to 05 (Python and C)
+- `receipts/`: per-stage receipts and completion records for Chapters 01 to 05
 - `docs/STATE.md`: chapter scoreboard, completion records, and live lessons
 - `docs/RUNBOOK.md`: operating rules for chapter runs
 - `ROADMAP.md`: what lands here as Chapters 05 to 08 clear
 
-Private keys, per-player state files, server binaries, and the Chapter 05 launch kit are intentionally not published. Puzzle parameters bind to the player key, so published receipts and solvers cannot be replayed as answers on another key.
+Private keys, per-player state files, and server binaries are intentionally not published. Puzzle parameters bind to the player key, so published receipts and solvers cannot be replayed as answers on another key.
 
 ## Reproducing the tooling
 

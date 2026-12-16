@@ -17,5 +17,30 @@ Chapter 04 Bob fields match signed body: PASS
 Chapter 04 Bob binds player_id: PASS
 Chapter 04 Bob bound receipts all listed: PASS
 Chapter 04 Bob cleared 2026-12-15T10:09:37.166Z | hall opted in: True
+Chapter 05 Rivest triage anchor.sig: PASS
+Chapter 05 Rivest triage bbs-board00: PASS
+Chapter 05 Rivest triage sb12-cal.trace genuine: PASS
+Chapter 05 Rivest triage http-418.trace forged (must fail): PASS
+Chapter 05 Rivest round 1 nonce recomputes: PASS
+Chapter 05 Rivest round 1 mask recomputes: PASS
+Chapter 05 Rivest round 1 TX waveform recomputes: PASS (max diff 0.00e+00)
+Chapter 05 Rivest round 1 solver gates: PASS
+Chapter 05 Rivest round 1 STEP line hash: PASS
+Chapter 05 Rivest round 1 OK receipt listed: PASS
+Chapter 05 Rivest round 2 nonce recomputes: PASS
+Chapter 05 Rivest round 2 mask recomputes: PASS
+Chapter 05 Rivest round 2 TX waveform recomputes: PASS (max diff 0.00e+00)
+Chapter 05 Rivest round 2 solver gates: PASS
+Chapter 05 Rivest round 2 STEP line hash: PASS
+Chapter 05 Rivest round 2 OK receipt listed: PASS
+Chapter 05 Rivest round 3 nonce recomputes: PASS
+Chapter 05 Rivest round 3 mask recomputes: PASS
+Chapter 05 Rivest round 3 TX waveform recomputes: PASS (max diff 0.00e+00)
+Chapter 05 Rivest round 3 solver gates: PASS
+Chapter 05 Rivest round 3 STEP line hash: PASS
+Chapter 05 Rivest round 3 OK receipt listed: PASS
+Chapter 05 Rivest CLEAR equals round 3 receipt: PASS
+Chapter 05 Rivest HALL ON recorded: PASS
+Chapter 05 Rivest cleared 2026-12-16T08:53:03Z | hall opted in: True
 
-RESULT: PASS, all four certificates verify under the seal key
+RESULT: PASS, Chapters 01 to 04 certificates verify under the seal key and Chapter 05 receipt chain recomputes exactly

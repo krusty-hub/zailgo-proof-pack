@@ -1,0 +1,23 @@
+{
+  "kind": "ch05-completion",
+  "data": {
+    "cleared_at_utc": "2026-12-16T08:53:03Z",
+    "clear_receipt": "4d59493ed5492163b8e76117a2fd8e546f805687b51bc2410274a3b0d2b686f7",
+    "round_receipts": {
+      "1": "9aee5abe653df72897b36b6d9bdbe30a674bc7eca16e3d2d218a544cd21fd678",
+      "2": "c0170df22b4400a4ac1bc407f097c50ad98fc61f8c4b69f1ecff984cc322be71",
+      "3": "4d59493ed5492163b8e76117a2fd8e546f805687b51bc2410274a3b0d2b686f7"
+    },
+    "hall_reply": "OK HALL ON",
+    "budget_credits": 6,
+    "budget_spent": 0,
+    "certificate": {
+      "issued": false,
+      "verdict": "Server issued no certificate for Chapter 05: no cert.pub exists on the server (find over /srv/ch05, /etc/edward/ch05, /opt/edward/docs/ch05), the guide never mentions a certificate, and the CLEAR response carried only OK + CLEAR lines. Proof is the recomputable FRAME/STEP receipt chain plus replayable CLEAR."
+    },
+    "replay_evidence": "Fresh session re-OPEN 2026-12-16 replayed CLEAR 4d59493ed5492163b8e76117a2fd8e546f805687b51bc2410274a3b0d2b686f7 and OK HALL ON (ch05/cert_hunt_transcript.log).",
+    "emulator_cross_check": "RV64 emulator nonce matched solver nonce on all 3 rounds (round 1 live before STEP, rounds 2-3 offline from saved FRAMEs).",
+    "arena": "None announced for Chapter 05 (index lists no arena for Rivest; guide has no arena section). No entry surface exists.",
+    "transcript": "ch05/phaseb_transcript.log"
+  }
+}

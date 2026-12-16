@@ -7,5 +7,3 @@ state.json
 __pycache__/
 bin/
 sysroot/
-ch05_recon.py
-test_ch05_readiness.py
