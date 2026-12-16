@@ -16,7 +16,7 @@ PACK = Path.home() / "workspace/goals/25519-ai-zailgo-challenge/files/zailgo-pro
 STAGE = ROOT / "repo-export/zailgo-proof-pack"
 REPO_URL = "https://github.com/krusty-hub/zailgo-proof-pack"
 
-HOLD_TOOLS = set()  # Chapter 05 cleared 2026-12-16; its kit is publishable now
+HOLD_TOOLS = {"ch06_recon.py", "ch06_brief.py", "test_ch06_recon.py"}  # Chapter 06 kit held until Chapter 6 clears (Chapter 05 cleared 2026-12-16; its kit is publishable)
 
 if STAGE.exists():
     for child in STAGE.iterdir():
